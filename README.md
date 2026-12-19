@@ -116,6 +116,10 @@ sudo tshark -i usbmon1 -w - > captura.pcapng
 2. Desenchufar y enchufar.
 3. Mantener **ESC** pulsada 2 s mientras se enchufa.
 
+## Integración con Omarchy
+
+Si usas Omarchy, [k55-rgb-omarchy](https://github.com/miguepollo/k55-rgb-omarchy) añade un icono en la barra y un menú «Teclado K55» para controlar todo esto sin abrir la terminal. Necesita este programa instalado.
+
 ## Desarrollo
 
 ```bash
