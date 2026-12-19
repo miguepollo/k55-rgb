@@ -1,0 +1,10 @@
+[Unit]
+Description=K55 Core TKL: demonio de iluminación
+
+[Service]
+ExecStart=%h/.local/bin/k55 demonio
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

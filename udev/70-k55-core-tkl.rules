@@ -1,0 +1,2 @@
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1b1c", ATTRS{idProduct}=="2b20", ENV{K55CORE}="1"
+SUBSYSTEM=="hidraw", ENV{K55CORE}=="1", KERNELS=="*:1.1", TAG+="uaccess"
