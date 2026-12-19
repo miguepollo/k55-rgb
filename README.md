@@ -130,3 +130,7 @@ k55/efectos/    un fichero por efecto
 systemd/        unidad del servicio
 udev/           regla de acceso al hidraw
 ```
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
